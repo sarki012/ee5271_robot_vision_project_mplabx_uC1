@@ -1,0 +1,1 @@
+ -c -mcpu=$(MP_PROCESSOR_OPTION)  -omf=elf -DXPRJ_default=$(CND_CONF)    -I"FreeRTOSHeaders" -I"RoboticArmUC2Headers" -I"asm" -Wa,-g,--no-relax,-ahl$(MP_EXTRA_AS_POST)  -mdfp="${DFP_DIR}/xc16"C:\Users\eriks\1mplabx\ee5271_project\MPLABX\robot_vision_uc2\asm\portasm_dsPIC.S

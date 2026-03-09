@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://www.netbeans.org/ns/project/1">
+    <type>com.microchip.mplab.nbide.embedded.makeproject</type>
+    <configuration>
+        <data xmlns="http://www.netbeans.org/ns/make-project/1">
+            <name>RoboticArmUC1</name>
+            <creation-uuid>607a76b3-b935-40c3-81c2-244c74a098f0</creation-uuid>
+            <make-project-type>0</make-project-type>
+            <c-extensions>c</c-extensions>
+            <cpp-extensions/>
+            <header-extensions>h</header-extensions>
+            <asminc-extensions/>
+            <sourceEncoding>ISO-8859-1</sourceEncoding>
+            <make-dep-projects/>
+            <sourceRootList>
+                <sourceRootElem>C:/Program Files/Microchip/xc16/v2.00/support/dsPIC33E/gld</sourceRootElem>
+                <sourceRootElem>asm</sourceRootElem>
+                <sourceRootElem>Excavator</sourceRootElem>
+                <sourceRootElem>FreeRTOS</sourceRootElem>
+                <sourceRootElem>FreeRTOSHeaders</sourceRootElem>
+                <sourceRootElem>ExcavatorHeaders</sourceRootElem>
+                <sourceRootElem>RoboticArmUC1</sourceRootElem>
+                <sourceRootElem>RoboticArmUC1Headers</sourceRootElem>
+                <sourceRootElem>../../../../../../../Program Files/Microchip/xc16/v2.10/support/dsPIC33E/gld</sourceRootElem>
+            </sourceRootList>
+            <confList>
+                <confElem>
+                    <name>default</name>
+                    <type>2</type>
+                </confElem>
+            </confList>
+            <formatting>
+                <project-formatting-style>false</project-formatting-style>
+            </formatting>
+        </data>
+    </configuration>
+</project>
